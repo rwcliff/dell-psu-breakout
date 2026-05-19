@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "dell-psu") (type "KiCad") (uri "${KIPRJMOD}/dell-psu.pretty") (options "") (descr ""))
+)
